@@ -26,7 +26,7 @@ claude -p --output-format json --tools "" --strict-mcp-config --setting-sources 
 ## Setup
 
 1. Install Claude Code and sign in once: open a terminal, run `claude`, then `/login`. Check with `claude auth status`, which should show `"authMethod": "claude.ai"`.
-2. Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/claude-selection-formatter/`.
+2. Build the plugin (`npm install`, then `npm run build`, which writes `main.js`), and copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/claude-selection-formatter/`.
 3. In Obsidian: **Settings → Community plugins**, turn off Restricted mode if needed, click reload, then enable **Claude Selection Formatter**.
 4. **Settings → Claude Selection Formatter → Test connection.** It should say "signed in via claude.ai (subscription)".
 
