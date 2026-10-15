@@ -1,0 +1,6 @@
+node_modules/
+# build output; shipped as a release asset, not committed
+main.js
+# Obsidian per-vault plugin settings
+data.json
+.env

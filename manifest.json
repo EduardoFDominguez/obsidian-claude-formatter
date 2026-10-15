@@ -1,0 +1,9 @@
+{
+  "id": "claude-selection-formatter",
+  "name": "Claude Selection Formatter",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Formats highlighted text into organized study-note Markdown using your local Claude Code CLI, replacing the selection in place.",
+  "author": "",
+  "isDesktopOnly": true
+}
