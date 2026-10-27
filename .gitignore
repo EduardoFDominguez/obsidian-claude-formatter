@@ -4,3 +4,4 @@ main.js
 # Obsidian per-vault plugin settings
 data.json
 .env
+*.log
